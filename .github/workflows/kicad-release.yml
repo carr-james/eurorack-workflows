@@ -30,7 +30,7 @@ jobs:
   generate-gerbers:
     runs-on: ubuntu-latest
     container:
-      image: ghcr.io/inti-cmnb/kicad_auto:dev_k9
+      image: ghcr.io/carr-james/eurorack-docker:latest
 
     steps:
       - name: Checkout repository
